@@ -13,12 +13,17 @@ a{text-decoration:none;color:inherit;}
 /* Navbar */
 .navbar{
   display:flex;justify-content:space-between;align-items:center;
-  padding:15px 30px;background:#222;color:#fff;position:sticky;top:0;z-index:1000;
+  padding:15px 20px;background:#222;color:#fff;position:sticky;top:0;z-index:1000;
 }
-.navbar h1{display:flex;align-items:center;}
-.navbar h1 img{width:45px;height:45px;border-radius:50%;border:2px solid #FFD700;}
-.navbar ul{list-style:none;display:flex;gap:20px;}
-.navbar ul li a{color:#fff;font-weight:500;transition:0.3s;}
+.navbar h1 img{
+  width:45px;height:45px;border-radius:50%;border:2px solid #FFD700;
+}
+.navbar ul{
+  list-style:none;display:flex;flex-wrap:wrap;gap:15px;justify-content:flex-end;
+}
+.navbar ul li a{
+  color:#fff;font-weight:500;font-size:0.9rem;transition:0.3s;
+}
 .navbar ul li a:hover{color:#FFD700;}
 
 /* Hero Section */
@@ -59,7 +64,7 @@ section{padding:60px 20px;text-align:center;}
   box-shadow:0 6px 20px rgba(0,0,0,0.1);transition:0.3s;text-align:center;
 }
 .product-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,0.2);}
-.product-card img{width:100%;height:auto;min-height:160px;object-fit:contain;border-radius:10px;margin-bottom:10px;background:#fff;}
+.product-card img{width:100%;height:auto;min-height:160px;object-fit:contain;border-radius:10px;margin-bottom:10px;}
 .product-card h3{font-weight:600;color:#000;}
 .sub-label{font-size:0.8rem;color:#555;display:block;margin-top:-5px;}
 
@@ -138,7 +143,7 @@ section{padding:60px 20px;text-align:center;}
   box-shadow:0 8px 25px rgba(0,0,0,0.15);
 }
 .mySlides {display:none;}
-.mySlides img{width:100%;height:450px;object-fit:contain;background:#fff;}
+.mySlides img{width:100%;height:450px;object-fit:contain;}
 
 /* Map */
 .map-container{margin:30px auto;max-width:900px;}
@@ -162,7 +167,7 @@ footer a{color:#FFD700;}
 @media(max-width:768px){
   .hero h2{font-size:2rem;}
   .fancy-about .grid{grid-template-columns:1fr;}
-  .product-card img{min-height:200px;}
+  .product-card img{min-height:150px;}
   .mySlides img{height:250px;}
 }
 </style>
@@ -239,7 +244,6 @@ footer a{color:#FFD700;}
     </div>
   </section>
 
-
 <!-- Gallery Slideshow -->
 <section id="gallery" class="gallery">
   <h2>📸 गॅलरी</h2>
@@ -295,3 +299,4 @@ showSlides();
 
 </body>
 </html>
+
