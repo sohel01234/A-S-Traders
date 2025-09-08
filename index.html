@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ए.एस. ट्रेडर्स</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f9f9f9;color:#333;}
+a{text-decoration:none;color:inherit;}
+
+/* Navbar */
+.navbar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 30px;background:#222;color:#fff;position:sticky;top:0;z-index:1000;
+}
+.navbar h1{font-size:1.5rem;color:#FFD700;display:flex;align-items:center;gap:10px;}
+.navbar h1 img{width:45px;height:45px;border-radius:50%;border:2px solid #FFD700;}
+.navbar ul{list-style:none;display:flex;gap:20px;}
+.navbar ul li a{color:#fff;font-weight:500;transition:0.3s;}
+.navbar ul li a:hover{color:#FFD700;}
+
+/* Hero Section */
+.hero{
+  text-align:center;padding:60px 20px;color:#FFFF00;
+  background:radial-gradient(circle at center,rgba(0,0,0,0) 0%,rgba(0,0,0,0.4) 100%),url('images/bg.jpg');
+  background-size:cover;background-repeat:repeat;
+}
+.hero h2{
+  font-size:3rem;margin-bottom:15px;
+  background:linear-gradient(90deg,#FFD700,#FF4500,#ADFF2F,#00BFFF);
+  background-size:300% 300%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  animation:gradientMove 5s ease infinite;text-shadow:3px 3px 8px rgba(0,0,0,0.6);
+}
+@keyframes gradientMove{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+.hero p{font-size:1.2rem;margin-bottom:25px;color:#fff;}
+
+/* Visiting Card */
+.visiting-card{
+  background:radial-gradient(circle at center,rgba(0,0,0,0) 0%,rgba(0,0,0,0.4) 100%),url('images/bg.jpg');
+  background-size:cover;background-repeat:repeat;
+  display:inline-block;padding:20px;border-radius:15px;color:#fff;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);max-width:600px;width:100%;margin-bottom:20px;
+}
+.visiting-card img{width:100%;border-radius:10px;margin-bottom:10px;}
+.btn{display:inline-block;margin:10px 5px;padding:12px 25px;background:#FFD700;color:#8B0000;
+  font-weight:600;border-radius:50px;box-shadow:0 4px 12px rgba(0,0,0,0.3);transition:0.3s;}
+.btn:hover{background:#FFEA00;transform:translateY(-3px);}
+
+/* Section General */
+section{padding:60px 20px;text-align:center;}
+
+/* Products */
+.products h2{font-size:2.5rem;margin-bottom:40px;color:#222;}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+.product-card{
+  background:#fff;border-radius:15px;padding:15px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);transition:0.3s;text-align:center;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.product-card img{width:100%;height:auto;min-height:160px;object-fit:cover;border-radius:10px;margin-bottom:10px;}
+.product-card h3{font-weight:600;color:#000;}
+.sub-label{font-size:0.8rem;color:#555;display:block;margin-top:-5px;}
+
+/* Fancy About Section */
+.fancy-about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b, #ffdd00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s infinite alternate;
+}
+.fancy-about .description {
+  background: linear-gradient(135deg, #fff, #fff8e1, #ffe0b2);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width:900px;margin:0 auto;
+}
+.fancy-about .description:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+.fancy-about h3 {
+  font-size: 1.8rem;
+  color: #d35400;
+  margin-bottom: 15px;
+}
+.fancy-about .brand {
+  color: #e67e22;
+  font-weight: 700;
+}
+.fancy-about .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+.fancy-about .grid div {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.fancy-about .grid div:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.fancy-about .highlight {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  background: #fffae6;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: inset 0 0 10px rgba(255,215,0,0.3);
+}
+.fancy-about .closing {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #333;
+}
+
+/* Gallery Slideshow */
+.gallery h2{font-size:2.5rem;margin-bottom:40px;}
+.slideshow-container {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+.mySlides {display:none;}
+.mySlides img{width:100%;height:450px;object-fit:cover;}
+
+/* Map */
+.map-container{margin:30px auto;max-width:900px;}
+.map-container iframe{width:100%;height:450px;border:0;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.3);}
+
+/* Footer */
+footer{
+  background:#222;color:#fff;padding:20px;text-align:center;
+}
+footer a{color:#FFD700;}
+
+/* Floating */
+.whatsapp-btn{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px 20px;border-radius:50px;
+  font-weight:bold;z-index:1000;box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.whatsapp-btn:hover{background:#1ebe57;}
+
+/* Visitor Counter */
+.visitor-counter{margin:20px 0;font-size:14px;color:#ccc;}
+.visitor-counter span{font-weight:bold;color:#FFD700;}
+
+@media(max-width:768px){
+  .hero h2{font-size:2rem;}
+  .fancy-about .grid{grid-template-columns:1fr;}
+  .product-card img{min-height:200px;}
+  .mySlides img{height:250px;}
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <h1><img src="images/logo.jpg" alt="AS Traders Logo"> ए.एस. ट्रेडर्स</h1>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#map">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Hero -->
+<section id="hero" class="hero">
+  <h2>ए.एस. ट्रेडर्स</h2>
+  <p>आमच्या ऑनलाइन प्लॅटफॉर्मवर आपले स्वागत आहे</p>
+  <div class="visiting-card">
+    <a href="images/vc.jpg" download="AS_Traders_VisitingCard.jpg">
+      <img src="images/vc.jpg" alt="Visiting Card">
+    </a>
+    <a href="https://wa.me/917249073586" target="_blank" class="btn">WhatsApp</a>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="products">
+  <h2>आमची उत्पादने</h2>
+  <div class="product-grid">
+    <div class="product-card"><img src="images/stationery.jpg" alt="Stationery"><h3>पत्रावळी</h3></div>
+    <div class="product-card"><img src="images/trays.jpg" alt="Trays"><h3>द्रोण</h3></div>
+    <div class="product-card"><img src="images/paper_cups.jpg" alt="Paper Cups"><h3>पेपर कप</h3></div>
+    <div class="product-card"><img src="images/bags.jpg" alt="Bags"><h3>बॅग्स</h3><span class="sub-label">👜 Hand Bags</span></div>
+    <div class="product-card"><img src="images/broom.jpg" alt="Broom"><h3>झाडू</h3></div>
+    <div class="product-card"><img src="images/mop.jpg" alt="Mop"><h3>मॉप</h3></div>
+    <div class="product-card"><img src="images/wiper.jpg" alt="Wiper"><h3>वायपर</h3></div>
+    <div class="product-card"><img src="images/kitchen_items.jpg" alt="Kitchen Items"><h3>किचन उपयुक्त वस्तू 🍳</h3></div>
+    <div class="product-card"><img src="images/glassware.jpg" alt="Glassware"><h3>ग्लास 🥂</h3></div>
+    <div class="product-card"><img src="images/agarbatti.jpg" alt="Agarbatti"><h3>अगर्बत्ती 🕯️</h3></div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="products fancy-about">
+    <h2>🌟 आमच्याबद्दल 🌟</h2>
+    <div class="description">
+      <h3>🛍️ तुमचं विश्वासाचं ठिकाण – <span class="brand">ए.एस. ट्रेडिंग</span></h3>
+      <p>
+        आमचं दुकान हे फक्त खरेदीचं ठिकाण नाही,  
+        तर तुमच्या प्रत्येक गरजेचं समाधान देणारं एक छोटं कुटुंब आहे. ✨  
+        एकदा आमच्याकडे आलात की तुम्हाला फक्त वस्तू मिळणार नाहीत,  
+        तर मिळेल → <b>एक विश्वासार्ह नातं!</b>
+      </p>
+      <div class="grid">
+        <div>🍳 <b>किचन आयटम्स</b><br><span>👉 स्वयंपाकघर अधिक स्मार्ट व सोयीस्कर</span></div>
+        <div>☕ <b>पेपर कप</b><br><span>👉 पार्टी/कॅफे साठी परफेक्ट सोल्युशन</span></div>
+        <div>👜 <b>बॅग्स</b><br><span>👉 खरेदी आणि गिफ्टिंगसाठी स्टायलिश</span></div>
+        <div>🧹 <b>झाडू व मॉप</b><br><span>👉 घर आणि ऑफिस सदैव स्वच्छ</span></div>
+        <div>🥂 <b>ग्लासवेअर</b><br><span>👉 दैनंदिन वापर ते खास पार्टीसाठी</span></div>
+        <div>🕯️ <b>अगर्बत्ती</b><br><span>👉 घरात नेहमी सकारात्मक वातावरण</span></div>
+      </div>
+      <p class="highlight">
+        ✅ <b>उत्तम गुणवत्ता</b> | 💰 <b>योग्य दर</b> | 🤝 <b>दीर्घकालीन नातं</b>
+      </p>
+      <p class="closing">
+        ❤️ म्हणूनच, <span class="brand">ए.एस. ट्रेडिंग</span>मध्ये येणं म्हणजे  
+        <b>“खरेदी” नव्हे तर “आपल्या लोकांना भेटणं”</b> असं आम्हाला वाटतं.
+      </p>
+    </div>
+  </section>
+
+
+<!-- Gallery Slideshow -->
+<section id="gallery" class="gallery">
+  <h2>📸 गॅलरी</h2>
+  <div class="slideshow-container">
+    <div class="mySlides"><img src="images/shop1.jpg" alt="Shop 1"></div>
+    <div class="mySlides"><img src="images/shop2.jpg" alt="Shop 2"></div>
+    <div class="mySlides"><img src="images/shop3.jpg" alt="Shop 3"></div>
+    <div class="mySlides"><img src="images/shop4.jpg" alt="Shop 4"></div>
+    <div class="mySlides"><img src="images/shop5.jpg" alt="Shop 5"></div>
+  </div>
+</section>
+
+<!-- Map -->
+<div id="map" class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30376.329797553775!2d74.12426769733429!3d17.88352582342291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc24d426518fd85%3A0xa73376fd9025e614!2sA.S.%20Trading%20Wathar%20St.!5e0!3m2!1sen!2sin!4v1756202657213!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+<!-- Visitor Counter -->
+<div class="visitor-counter">
+<span>👁️</span> <span id="visitor-count">0</span>
+</div>
+
+<!-- Footer -->
+<footer>
+<p>📍 A.S. Traders, वाठार स्टेशन</p>
+<p>📞 +91 7249073586  </p>
+<p>© 2025 ए.एस. ट्रेडर्स | Developed with ❤️</p>
+</footer>
+
+<!-- Floating -->
+<a href="https://wa.me/917249073586" class="whatsapp-btn" target="_blank">WhatsApp</a>
+
+<script>
+// Visitor Counter
+fetch('https://api.countapi.xyz/hit/as-traders/visitors')
+  .then(res => res.json())
+  .then(data => {document.getElementById('visitor-count').innerText = data.value;});
+
+// Gallery Slideshow Auto
+let slideIndex = 0;
+function showSlides() {
+  let slides = document.getElementsByClassName("mySlides");
+  for (let i=0;i<slides.length;i++) {
+    slides[i].style.display="none";
+  }
+  slideIndex++;
+  if (slideIndex>slides.length) {slideIndex=1;}
+  slides[slideIndex-1].style.display="block";
+  setTimeout(showSlides, 3000); // 3 seconds
+}
+showSlides();
+</script>
+
+</body>
+</html>
